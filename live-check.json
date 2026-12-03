@@ -1,0 +1,88 @@
+{
+  "target": "https://mcpbridge-demo-neil-lien.vercel.app",
+  "checkedAt": "2026-12-03T16:08:55.089Z",
+  "passed": 16,
+  "failed": 0,
+  "results": [
+    {
+      "name": "GET /healthz is 200",
+      "ok": true,
+      "detail": "{\"status\":\"ok\",\"version\":\"0.1.0\",\"tools\":3,\"mcpEndpoint\":\"https://mcpbridge-demo-neil-lien.vercel.app/mcp\",\"uptimeSecond"
+    },
+    {
+      "name": "healthz reports tools",
+      "ok": true,
+      "detail": "tools=3"
+    },
+    {
+      "name": "healthz advertises the public mcp endpoint",
+      "ok": true,
+      "detail": "https://mcpbridge-demo-neil-lien.vercel.app/mcp"
+    },
+    {
+      "name": "resource metadata is 200",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "authorization-server metadata is 200",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "issuer matches base url",
+      "ok": true,
+      "detail": "https://mcpbridge-demo-neil-lien.vercel.app/"
+    },
+    {
+      "name": "POST /mcp without a token is 401",
+      "ok": true,
+      "detail": "status=401"
+    },
+    {
+      "name": "POST /register returns 201",
+      "ok": true,
+      "detail": "status=201"
+    },
+    {
+      "name": "register returns client_id",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "GET /authorize redirects with a code",
+      "ok": true,
+      "detail": "http://localhost:3919/callback?code=eyJ0eXAiOiJjb2RlIiwiY2lkIjoiZXlKMGVYQWlPaUpqYkdsbGJuUWlMQ0p5ZFNJNld5Sm9kSFJ3T2k4dmJHOWpZV3hvYjNOME9qTTVN"
+    },
+    {
+      "name": "POST /token returns 200",
+      "ok": true,
+      "detail": "{\"access_token\":\"eyJ0eXAiOiJhY2Nlc3MiLCJjaWQiOiJleUowZVhBaU9pSmpiR2xsYm5RaUxDSnlkU0k2V3lKb2RIUndPaTh2Ykc5allXeG9iM04wT2pNNU1Ua3ZZMkZzYkdKaFk"
+    },
+    {
+      "name": "token response has access_token",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "token response has refresh_token",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "MCP initialize succeeds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tools/list returns tools",
+      "ok": true,
+      "detail": "count=3"
+    },
+    {
+      "name": "tool call against live upstream succeeds",
+      "ok": true,
+      "detail": "{\"content\":[{\"type\":\"text\",\"text\":\"{\\n  \\\"latitude\\\": 31.247803,\\n  \\\"longitude\\\": 121.5,\\n  \\\"generationtime_ms\\\": 0.01633167266845703,\\n  \\\"utc_offset_seconds"
+    }
+  ]
+}
