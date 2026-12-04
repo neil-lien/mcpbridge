@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service — MCPBridge</title>
+<meta name="description" content="The terms that govern this website and the MCPBridge Setup service: the one-time engagement, payment and refunds through Creem, acceptable use, liability, and termination. The MCPBridge software itself is MIT licensed.">
+<meta name="theme-color" content="#0E1526">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MCPBridge">
+<meta property="og:title" content="Terms of Service — MCPBridge">
+<meta property="og:description" content="The one-time Setup service, payment and refunds, acceptable use, liability, and termination.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='8'%20fill='%230E1526'/%3E%3Cpath%20d='M8%2023v-5.5a8%208%200%200%201%2016%200V23'%20fill='none'%20stroke='%234D8DFF'%20stroke-width='2.6'%20stroke-linecap='round'/%3E%3Cpath%20d='M4.5%2019h23'%20stroke='%238FB6FF'%20stroke-width='2.2'%20stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="wrap header__inner">
+    <a class="brand" href="index.html">
+      <img class="brand__mark" src="assets/logo.svg" alt="" width="30" height="30">
+      <span>MCPBridge</span>
+    </a>
+    <input class="nav-check" type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+    <label class="nav-toggle" for="nav-toggle">
+      <span></span><span></span><span></span>
+    </label>
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__link" href="index.html">Product</a>
+      <a class="nav__link" href="pricing.html">Pricing</a>
+      <a class="nav__link" href="support.html">Support</a>
+      <a class="nav__link" href="privacy.html">Privacy</a>
+      <a class="nav__link" href="terms.html" aria-current="page">Terms</a>
+    </nav>
+    <a class="btn btn--sm header__cta" href="pricing.html">Start free</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="page-head">
+    <div class="wrap">
+      <h1>Terms of Service</h1>
+      <p>These terms govern this website and the one-time Setup service. The MCPBridge software is distributed separately under the MIT license, and that license — not these terms — governs your use of the code.</p>
+      <p class="meta">Last updated: December 3, 2026</p>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <article class="prose">
+
+      <div class="callout">
+        <p><strong>Short version:</strong> the software is free and MIT licensed — run it wherever you like. The only thing you buy from us is a one-time Setup service: we build and deploy the server for you. Use MCPBridge only with APIs you are allowed to access. Creem handles the payment; we never see card details. You can cancel before work starts for a full refund, and either side can end the engagement.</p>
+      </div>
+
+      <h2>1. Agreement and the service</h2>
+      <p>By buying a Setup or using this website, you agree to these terms. If you buy on behalf of a company, you confirm you are authorised to bind that company, and "you" then includes it.</p>
+      <p>MCPBridge turns an OpenAPI 3.x document into a remote Model Context Protocol server. Each API operation becomes an MCP tool; the server is exposed over Streamable HTTP and secured with OAuth 2.1, including dynamic client registration and PKCE. The software is open source under the MIT license and runs on machines you control — we do not host it for you. The paid product is the Setup service described in section 3: we build the server from your spec and deploy it to infrastructure of your choosing. These terms cover this website and the Setup service. The MIT license, not these terms, governs your use, modification, and redistribution of the software itself.</p>
+
+      <h2>2. Contact details and eligibility</h2>
+      <ul>
+        <li>You must be at least 18 years old, or the age of majority where you live, to buy the Setup service.</li>
+        <li>The only detail we ask for is a working email address: we use it for the order, the delivery, and support. It is also where invoicing through Creem is sent.</li>
+        <li>There is no account, no password, and no login. The software runs on your own machine or cloud; this website is static.</li>
+        <li>Tell us promptly at <a href="mailto:support@mcpbridge.dev">support@mcpbridge.dev</a> if you believe your order or email has been compromised.</li>
+      </ul>
+
+      <h2>3. Payment, refunds, and the bug-fix window</h2>
+      <p>The only paid item is the Setup service: a one-time fee of US$299, as listed on the <a href="pricing.html">pricing page</a>. It covers one API with up to 50 endpoints. Prices are in US dollars and exclude any tax that applies in your jurisdiction, which may be added at checkout.</p>
+      <ul>
+        <li><strong>Merchant of record:</strong> <strong>Creem</strong> processes the payment as merchant of record. It collects your card details directly and handles the applicable sales tax; we receive an order number and the email you enter at checkout, and never the card data.</li>
+        <li><strong>What you are buying:</strong> a service, not a software licence. The software itself is free under the MIT license, and the fee buys the scoping, build, and deployment work described on the pricing page.</li>
+        <li><strong>Cancelling before work starts:</strong> full refund. Email us and the order is cancelled and refunded in full, including any tax charged.</li>
+        <li><strong>Cancelling after work starts:</strong> we invoice the portion of the work already completed and refund the remainder.</li>
+        <li><strong>After delivery:</strong> bug fixes in what we delivered are included at no charge for 14 days. Changes after the window, and work outside the agreed scope, are quoted separately.</li>
+        <li><strong>Nothing renews:</strong> this is a one-time charge. There is no subscription, no per-call billing, and no automatic renewal.</li>
+      </ul>
+
+      <h2>4. Your content and your API</h2>
+      <p>You keep all rights to the OpenAPI documents, descriptions, and configuration you send us. For a Setup engagement you grant us a limited licence to use that content only to build and deploy the server you ordered — nothing more, and no right to reuse it for another customer.</p>
+      <p>You are responsible for having the right to use every API you point MCPBridge at, and for complying with that API's own terms, rate limits, and authentication requirements. MCPBridge does not grant you access to any third-party API, and we are not a party to the agreement between you and that provider.</p>
+      <p>The tool definitions generated from your spec are yours to use with your own API. Do not use MCPBridge to proxy an API you do not control in order to misrepresent it to users or agents.</p>
+
+      <h2>5. Acceptable use</h2>
+      <p>Do not use the service to:</p>
+      <ul>
+        <li>access APIs, accounts, or data you are not authorised to access, or to evade another provider's authentication or rate limits;</li>
+        <li>break the law, infringe intellectual property, distribute malware, or facilitate fraud, harassment, or spam;</li>
+        <li>probe, scan, or attempt to breach a server we deployed for another customer, or our infrastructure;</li>
+        <li>circumvent the agreed scope (for example, sending more than 50 endpoints under a single order), or resell the Setup service as your own without our written permission;</li>
+        <li>send traffic that is deliberately designed to overload the server we deploy for you or the APIs behind it.</li>
+      </ul>
+      <p>We may pause or decline work that is causing harm or creating legal exposure. Where it is reasonable and lawful to do so, we will tell you why and how to fix it.</p>
+
+      <h2>6. Service changes and availability</h2>
+      <p>The software runs on infrastructure you control, so availability is a matter between you and your hosting provider — we make no availability guarantee for it. We keep this website and the Setup intake available and may change or retire either. If we stop offering the Setup service, orders already paid for are completed or refunded in full.</p>
+
+      <h2>7. Intellectual property</h2>
+      <p>This website, the MCPBridge name, and the MCPBridge logo belong to us. The command-line tool is open source under the MIT license; that license, not these terms, governs your use, modification, and redistribution of the code. The servers we build for Setup customers belong to those customers, aside from the MIT-licensed code they contain. Nothing here transfers ownership of your content or of the APIs you connect.</p>
+
+      <h2>8. Disclaimer of warranties</h2>
+      <p>The software is provided "as is", without warranty of any kind, as stated in the MIT license, and we give no warranty for it beyond what that license says. The Setup service is performed with reasonable skill and care. Beyond that, to the extent the law allows, we disclaim implied warranties of merchantability, fitness for a particular purpose, and non-infringement, and we do not warrant that generated tools will be free of errors, that a model will call them correctly, or that your API will behave as its specification claims. You are responsible for testing generated endpoints before relying on them in production. The paid part of this agreement is a service, not a software licence.</p>
+
+      <h2>9. Limitation of liability</h2>
+      <p>To the extent the law allows, neither party is liable for indirect, incidental, special, or consequential damages, or for lost profits, revenue, or data, arising from these terms or the Setup service. Our total liability for any claim is limited to the greater of the amount you paid us under the Setup order that gave rise to the claim, or US$100. These limits do not apply to fraud, wilful misconduct, or anything else that cannot be limited by law, and they do not limit your obligation to pay for work already performed under an order.</p>
+
+      <h2>10. Termination</h2>
+      <p>You can cancel a Setup order at any time before delivery by emailing support; see section 3 for what is refundable. We may decline or stop work on an order if you materially breach these terms, if we are required to by law, or if the work creates a security or legal risk to us or to others. Where practical, we will give you notice and a chance to remedy the breach first.</p>
+      <p>When the engagement ends, any files you sent us are deleted within 30 days, as described in the <a href="privacy.html">privacy policy</a>. Your right to use the MIT-licensed software is unaffected — the license is perpetual. Sections 4, 7, 8, 9, and 11 survive termination.</p>
+
+      <h2>11. Governing law and disputes</h2>
+      <p>These terms are governed by the laws of the State of Delaware, United States, without regard to its conflict of law rules. You and we agree to the exclusive jurisdiction of the state and federal courts located in Delaware for any dispute that is not resolved informally. Before filing, contact us at <a href="mailto:support@mcpbridge.dev">support@mcpbridge.dev</a> and give us 30 days to try to resolve it. If you are a consumer resident elsewhere, this section does not remove protections you have under the mandatory law of your own country.</p>
+
+      <h2>12. Changes to these terms</h2>
+      <p>We may update these terms to reflect changes in the service or the law. The new version takes effect when we publish it on this page, and material changes are announced on this page at least 14 days before they take effect. If you place an order after that date, you accept the updated terms.</p>
+
+      <h2>13. Contact</h2>
+      <p>Questions about these terms: <a href="mailto:support@mcpbridge.dev">support@mcpbridge.dev</a>. See also our <a href="privacy.html">privacy policy</a> and <a href="support.html">support page</a>.</p>
+
+    </article>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <a class="brand" href="index.html">
+          <img class="brand__mark" src="assets/logo.svg" alt="" width="30" height="30">
+          <span>MCPBridge</span>
+        </a>
+        <p class="footer__tag">Turn any REST API into an AI-agent-ready MCP server.</p>
+      </div>
+      <div class="footer__col">
+        <p class="footer__h">Product</p>
+        <a href="index.html">Overview</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="support.html">Support</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__h">Legal</p>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of service</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__h">Contact</p>
+        <a href="mailto:support@mcpbridge.dev">support@mcpbridge.dev</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 MCPBridge. All rights reserved.</p>
+      <p><a href="mailto:support@mcpbridge.dev">support@mcpbridge.dev</a></p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

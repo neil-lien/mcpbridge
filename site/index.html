@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCPBridge — Turn any REST API into an MCP server</title>
+<meta name="description" content="Give MCPBridge an OpenAPI 3.x spec and it generates a remote MCP server: every API operation becomes a tool, secured with OAuth 2.1 and served over Streamable HTTP. MIT licensed — self-host in one command, or have us set it up for you.">
+<meta name="theme-color" content="#0E1526">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MCPBridge">
+<meta property="og:title" content="MCPBridge — Turn any REST API into an MCP server">
+<meta property="og:description" content="OpenAPI 3.x in, an OAuth-secured remote MCP server out. Every API operation becomes a tool.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='8'%20fill='%230E1526'/%3E%3Cpath%20d='M8%2023v-5.5a8%208%200%200%201%2016%200V23'%20fill='none'%20stroke='%234D8DFF'%20stroke-width='2.6'%20stroke-linecap='round'/%3E%3Cpath%20d='M4.5%2019h23'%20stroke='%238FB6FF'%20stroke-width='2.2'%20stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="wrap header__inner">
+    <a class="brand" href="index.html">
+      <img class="brand__mark" src="assets/logo.svg" alt="" width="30" height="30">
+      <span>MCPBridge</span>
+    </a>
+    <input class="nav-check" type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+    <label class="nav-toggle" for="nav-toggle">
+      <span></span><span></span><span></span>
+    </label>
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__link" href="index.html" aria-current="page">Product</a>
+      <a class="nav__link" href="pricing.html">Pricing</a>
+      <a class="nav__link" href="support.html">Support</a>
+      <a class="nav__link" href="privacy.html">Privacy</a>
+      <a class="nav__link" href="terms.html">Terms</a>
+    </nav>
+    <a class="btn btn--sm header__cta" href="pricing.html">Start free</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow">OpenAPI 3.x → MCP</p>
+        <h1>Turn any REST API into an AI-agent-ready MCP server.</h1>
+        <p class="hero__lede">Point MCPBridge at an OpenAPI document and it returns a remote MCP server where every API operation is a tool — secured with OAuth 2.1 and served over Streamable HTTP.</p>
+        <div class="hero__actions">
+          <a class="btn btn--lg btn--on-dark" href="https://render.com/deploy?repo=https://github.com/neil-lien/mcpbridge">Deploy free</a>
+          <a class="btn btn--lg btn--ghost" href="https://github.com/neil-lien/mcpbridge">View source</a>
+        </div>
+        <p class="hero__meta">MIT licensed and free to self-host — or have us set it up for you.</p>
+      </div>
+      <div class="panel">
+        <div class="codebar">
+          <span class="codebar__dot"></span>
+          <span class="codebar__dot"></span>
+          <span class="codebar__dot"></span>
+          <span class="codebar__name">terminal</span>
+        </div>
+        <pre class="code"><code><span class="p">$</span> npx mcpbridge serve <span class="p">--spec</span> openapi.json
+
+<span class="k">MCPBridge</span> 0.1.0
+  spec      openapi.json   <span class="p">·</span>  OpenAPI 3.1.0
+  tools     42 operations mapped
+  endpoint  <span class="s">http://localhost:3000/mcp</span>
+  auth      OAuth 2.1   <span class="p">·</span>  dynamic client registration   <span class="p">·</span>  PKCE
+
+<span class="p">listening on http://localhost:3000</span></code></pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="quickstart">
+    <div class="wrap">
+      <div class="section__head">
+        <p class="eyebrow eyebrow--dark">How it works</p>
+        <h2>From spec to agent in three steps.</h2>
+        <p>No glue code, no separate tool definitions, no hand-written auth layer.</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step__n">01</span>
+          <h3>Upload your spec</h3>
+          <p>Hand MCPBridge an OpenAPI 3.x document, JSON or YAML. It reads every path, operation, parameter, and request body schema.</p>
+        </li>
+        <li class="step">
+          <span class="step__n">02</span>
+          <h3>Get your endpoint</h3>
+          <p>You get a Streamable HTTP endpoint plus the OAuth 2.1 metadata clients need. Registration and PKCE are part of the flow — no shared secret to copy around.</p>
+        </li>
+        <li class="step">
+          <span class="step__n">03</span>
+          <h3>Connect any MCP client</h3>
+          <p>Add the endpoint to Claude, Cursor, or any MCP-compatible client. Each tool call is translated back into a call against your REST API.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="tools">
+    <div class="wrap split">
+      <div class="split__copy">
+        <p class="eyebrow eyebrow--dark">Generated tools</p>
+        <h2>Every operation becomes a typed tool.</h2>
+        <p>Tools are derived directly from your spec, so the agent sees the same contract your API already publishes.</p>
+        <ul class="checklist">
+          <li><span class="tick" aria-hidden="true">✓</span><span><strong>Names and descriptions</strong> come from the operation, so the model knows what to call.</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><strong>Input schemas</strong> are built from path, query, and body parameters, including required fields.</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><strong>Errors</strong> are returned to the client with the upstream status and message.</span></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <div class="codebar">
+          <span class="codebar__dot"></span>
+          <span class="codebar__dot"></span>
+          <span class="codebar__dot"></span>
+          <span class="codebar__name">tools/list — example response</span>
+        </div>
+        <pre class="code"><code>{
+  <span class="k">"tools"</span>: [
+    {
+      <span class="k">"name"</span>: <span class="s">"search_stays"</span>,
+      <span class="k">"description"</span>: <span class="s">"Search available stays by destination and dates"</span>,
+      <span class="k">"inputSchema"</span>: {
+        <span class="k">"type"</span>: <span class="s">"object"</span>,
+        <span class="k">"properties"</span>: {
+          <span class="k">"destination"</span>: { <span class="k">"type"</span>: <span class="s">"string"</span> },
+          <span class="k">"check_in"</span>:    { <span class="k">"type"</span>: <span class="s">"string"</span>, <span class="k">"format"</span>: <span class="s">"date"</span> },
+          <span class="k">"guests"</span>:      { <span class="k">"type"</span>: <span class="s">"integer"</span>, <span class="k">"minimum"</span>: 1 }
+        },
+        <span class="k">"required"</span>: [<span class="s">"destination"</span>]
+      }
+    },
+    {
+      <span class="k">"name"</span>: <span class="s">"cancel_booking"</span>,
+      <span class="k">"description"</span>: <span class="s">"Cancel an existing booking"</span>
+    }
+  ]
+}</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section__head">
+        <p class="eyebrow eyebrow--dark">Technical</p>
+        <h2>Built on the parts you already have.</h2>
+        <p>TypeScript on Node.js, the official MCP SDK, and a transport and auth model that clients can discover on their own.</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <span class="card__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l7 3v5.5c0 4.3-2.9 7.5-7 8.5-4.1-1-7-4.2-7-8.5V6l7-3z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+          </span>
+          <h3>OAuth 2.1 built in</h3>
+          <p>Dynamic client registration and PKCE are wired into the server, so an MCP client can authorize without a manually exchanged API key.</p>
+        </div>
+        <div class="card">
+          <span class="card__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 4c-2 0-3 1-3 3v2c0 1.2-.8 2-2 2 1.2 0 2 .8 2 2v2c0 2 1 3 3 3"/>
+              <path d="M15 4c2 0 3 1 3 3v2c0 1.2.8 2 2 2-1.2 0-2 .8-2 2v2c0 2-1 3-3 3"/>
+            </svg>
+          </span>
+          <h3>Schemas in, tools out</h3>
+          <p>Parameters and request bodies become JSON Schema inputs, so the model calls your API with the right shape instead of guessing.</p>
+        </div>
+        <div class="card">
+          <span class="card__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 9h14l-3.5-3.5"/>
+              <path d="M20 15H6l3.5 3.5"/>
+            </svg>
+          </span>
+          <h3>Streamable HTTP transport</h3>
+          <p>One remote URL speaks MCP. No local server process to babysit and no legacy SSE tunnel between your machine and the tools.</p>
+        </div>
+        <div class="card">
+          <span class="card__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="7" rx="2"/>
+              <rect x="3" y="13" width="18" height="7" rx="2"/>
+              <path d="M7 7.5h.01M7 16.5h.01"/>
+            </svg>
+          </span>
+          <h3>Self-host, or we set it up</h3>
+          <p>The CLI is MIT licensed: run <code>npx mcpbridge serve --spec openapi.json</code> on your own machine, or book a one-time setup and we build and deploy it for you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap cta-band__inner">
+      <h2>Your API, ready for agents.</h2>
+      <p>Free to self-host under the MIT license. Setup is a one-time $299 engagement if you want it built and deployed for you.</p>
+      <a class="btn btn--lg btn--on-dark" href="pricing.html">See pricing</a>
+      <a class="btn btn--lg btn--ghost" href="https://render.com/deploy?repo=https://github.com/neil-lien/mcpbridge">Deploy free on Render</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <a class="brand" href="index.html">
+          <img class="brand__mark" src="assets/logo.svg" alt="" width="30" height="30">
+          <span>MCPBridge</span>
+        </a>
+        <p class="footer__tag">Turn any REST API into an AI-agent-ready MCP server.</p>
+      </div>
+      <div class="footer__col">
+        <p class="footer__h">Product</p>
+        <a href="index.html">Overview</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="support.html">Support</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__h">Legal</p>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of service</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__h">Contact</p>
+        <a href="mailto:support@mcpbridge.dev">support@mcpbridge.dev</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 MCPBridge. All rights reserved.</p>
+      <p><a href="mailto:support@mcpbridge.dev">support@mcpbridge.dev</a></p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

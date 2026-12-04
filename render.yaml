@@ -1,0 +1,24 @@
+# Render Blueprint — free tier, no credit card required.
+#
+# 1. Push this repo to GitHub (public is free).
+# 2. Render dashboard → New → Blueprint → pick the repo.
+# 3. Render reads this file and creates the service. Done.
+#
+# The app detects RENDER_EXTERNAL_URL, so BASE_URL needs no manual setup:
+# the OAuth issuer will be https://<name>.onrender.com automatically.
+services:
+  - type: web
+    name: mcpbridge-demo
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      # Swap in your own OpenAPI document (URL or path) to serve another API.
+      - key: SPEC_URL
+        value: examples/open-meteo.json
+      # Turn off the consent screen only if you understand the tradeoff.
+      - key: AUTO_APPROVE
+        value: "0"

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing — MCPBridge</title>
+<meta name="description" content="MCPBridge is free and MIT licensed to self-host. Optional one-time setup is $299 for one API with up to 50 endpoints, deployed with OAuth 2.1 and HTTPS. Enterprise deployments are scoped per project.">
+<meta name="theme-color" content="#0E1526">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MCPBridge">
+<meta property="og:title" content="Pricing — MCPBridge">
+<meta property="og:description" content="Free to self-host under the MIT license. One-time setup for $299. Enterprise deployments scoped per project.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='8'%20fill='%230E1526'/%3E%3Cpath%20d='M8%2023v-5.5a8%208%200%200%201%2016%200V23'%20fill='none'%20stroke='%234D8DFF'%20stroke-width='2.6'%20stroke-linecap='round'/%3E%3Cpath%20d='M4.5%2019h23'%20stroke='%238FB6FF'%20stroke-width='2.2'%20stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="wrap header__inner">
+    <a class="brand" href="index.html">
+      <img class="brand__mark" src="assets/logo.svg" alt="" width="30" height="30">
+      <span>MCPBridge</span>
+    </a>
+    <input class="nav-check" type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+    <label class="nav-toggle" for="nav-toggle">
+      <span></span><span></span><span></span>
+    </label>
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__link" href="index.html">Product</a>
+      <a class="nav__link" href="pricing.html" aria-current="page">Pricing</a>
+      <a class="nav__link" href="support.html">Support</a>
+      <a class="nav__link" href="privacy.html">Privacy</a>
+      <a class="nav__link" href="terms.html">Terms</a>
+    </nav>
+    <a class="btn btn--sm header__cta" href="pricing.html">Get started</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="page-head">
+    <div class="wrap">
+      <h1>Pricing</h1>
+      <p>MCPBridge is free software. You can run it yourself today with no account and no call quota — or pay once and have us build and deploy it for you.</p>
+      <p class="meta">Prices in USD · one-time setup · no subscription</p>
+    </div>
+  </div>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="plans">
+
+        <div class="plan">
+          <p class="plan__name">Self-host</p>
+          <p class="plan__price"><span class="plan__amount">$0</span><span class="plan__period">free forever</span></p>
+          <p class="plan__desc">MIT licensed. Run the server wherever you already deploy Node.js.</p>
+          <ul class="plan__features">
+            <li><span class="tick" aria-hidden="true">✓</span><span>MIT license — no account, no seat count</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span>Unlimited tools, unlimited tool calls</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span>One command: <code>npx mcpbridge serve --spec openapi.json</code></span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span>Community support via GitHub Issues</span></li>
+          </ul>
+          <a class="btn btn--ghost" href="index.html#quickstart">Get started</a>
+        </div>
+
+        <div class="plan plan--featured">
+          <span class="plan__badge">Recommended for production</span>
+          <p class="plan__name">Setup</p>
+          <p class="plan__price"><span class="plan__amount">$299</span><span class="plan__period">one-time</span></p>
+          <p class="plan__desc">We turn your API into an MCP server and deploy it for you.</p>
+          <ul class="plan__features">
+            <li><span class="tick" aria-hidden="true">✓</span><span>1 API, up to 50 endpoints</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span>OAuth 2.1 and HTTPS configured</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span>Working endpoint handed over, ready for your MCP client</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span>Bug fixes free for 14 days after delivery</span></li>
+          </ul>
+          <a class="btn" href="https://creem.io/test/product/prod_2WMnNKsgr8HFwbd1F2yOAB">Book setup</a>
+          <p class="plan__foot">Test mode checkout</p>
+        </div>
+
+        <div class="plan">
+          <p class="plan__name">Enterprise</p>
+          <p class="plan__price"><span class="plan__amount plan__amount--text">Custom</span><span class="plan__period">scoped per project</span></p>
+          <p class="plan__desc">For deployments that need tenancy, SSO, or a contractual commitment.</p>
+          <ul class="plan__features">
+            <li><span class="tick" aria-hidden="true">✓</span><span>Multi-tenant deployments</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span>Self-managed SSO integration</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span>Custom SLA</span></li>
+          </ul>
+          <a class="btn btn--ghost" href="support.html#contact">Talk to us</a>
+        </div>
+
+      </div>
+      <p class="plans__note">Setup is paid through Creem, our payment processor, which collects card details directly — we never see them. The Book setup button currently points at a <strong>test-mode checkout</strong>: no real card is charged and no order is fulfilled. Self-hosting has no payment step at all.</p>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="faq">
+    <div class="wrap">
+      <div class="section__head">
+        <p class="eyebrow eyebrow--dark">FAQ</p>
+        <h2>Which option do I need?</h2>
+        <p>Free if you are comfortable running Node.js yourself. $299 if you want the server built and deployed for you. Custom if you need multi-tenancy, SSO, or contract terms.</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Is MCPBridge really free?</summary>
+          <div class="answer"><p>Yes. The CLI is MIT licensed and runs on your own machine with <code>npx mcpbridge serve --spec openapi.json</code>, on Node.js 20 or newer. There is no account, no call quota, and no licence fee; you only pay for whatever infrastructure you host it on.</p></div>
+        </details>
+        <details>
+          <summary>What does the $299 setup include?</summary>
+          <div class="answer"><p>One API with up to 50 endpoints. We import your OpenAPI 3.x document, generate the MCP server, configure OAuth 2.1 and HTTPS, and hand over a working endpoint you can connect a client to. Bug fixes in what we delivered are free for 14 days. It is a one-time fee, not a subscription.</p></div>
+        </details>
+        <details>
+          <summary>What is not included in the setup fee?</summary>
+          <div class="answer"><p>Ongoing hosting, monitoring, and on-call support are not included — the server runs on infrastructure you control. Changes to the API or the spec after the 14-day window are quoted separately, as are APIs larger than 50 endpoints. Those are Enterprise conversations.</p></div>
+        </details>
+        <details>
+          <summary>What counts as an endpoint?</summary>
+          <div class="answer"><p>One path and method pair in your OpenAPI document, such as <code>GET /stays/{id}</code>. Parameters, request bodies, and schemas are part of that endpoint, not separate items.</p></div>
+        </details>
+        <details>
+          <summary>Can I get a refund?</summary>
+          <div class="answer"><p>If we cannot deliver a working server from your spec, we refund the setup fee in full. Once delivery is complete the fee is not refundable, because the work has been handed over. Nothing is charged until you complete checkout, and the checkout on this page is still in test mode.</p></div>
+        </details>
+        <details>
+          <summary>How does an Enterprise engagement start?</summary>
+          <div class="answer"><p>Email <a href="mailto:support@mcpbridge.dev">support@mcpbridge.dev</a> with the number of APIs, the tenancy model, and your SSO requirements. We reply with a scope and a fixed quote for the project.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap cta-band__inner">
+      <h2>Free to run. Done for you if you want it.</h2>
+      <p>Self-host in one command, or book a one-time setup and we will deploy your API as an MCP server with OAuth 2.1 and HTTPS in place.</p>
+      <a class="btn btn--lg btn--on-dark" href="https://creem.io/test/product/prod_2WMnNKsgr8HFwbd1F2yOAB">Book setup — $299</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <a class="brand" href="index.html">
+          <img class="brand__mark" src="assets/logo.svg" alt="" width="30" height="30">
+          <span>MCPBridge</span>
+        </a>
+        <p class="footer__tag">Turn any REST API into an AI-agent-ready MCP server.</p>
+      </div>
+      <div class="footer__col">
+        <p class="footer__h">Product</p>
+        <a href="index.html">Overview</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="support.html">Support</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__h">Legal</p>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of service</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__h">Contact</p>
+        <a href="mailto:support@mcpbridge.dev">support@mcpbridge.dev</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 MCPBridge. All rights reserved.</p>
+      <p><a href="mailto:support@mcpbridge.dev">support@mcpbridge.dev</a></p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
