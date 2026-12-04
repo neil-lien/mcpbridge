@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="MCPBridge">
+  <rect width="32" height="32" rx="8" fill="#0E1526"/>
+  <path d="M8 23v-5.5a8 8 0 0 1 16 0V23" fill="none" stroke="#4D8DFF" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M4.5 19h23" stroke="#8FB6FF" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

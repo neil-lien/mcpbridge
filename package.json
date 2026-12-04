@@ -1,0 +1,47 @@
+{
+  "name": "mcpbridge",
+  "version": "0.1.0",
+  "description": "Turn any REST API into an AI-agent-ready MCP server. OpenAPI in, OAuth-secured remote MCP server out.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "mcpbridge": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli.ts serve --spec examples/open-meteo.json --port 3000",
+    "start": "node dist/cli.js serve --spec examples/open-meteo.json",
+    "tools": "tsx src/cli.ts tools --spec examples/open-meteo.json",
+    "test": "tsx test/e2e.ts && tsx test/pagination.ts",
+    "test:pagination": "tsx test/pagination.ts",
+    "bench": "tsx test/bench.ts"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "openapi",
+    "ai-agents",
+    "oauth"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "express": "^5.2.1",
+    "yaml": "^2.8.1",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}
