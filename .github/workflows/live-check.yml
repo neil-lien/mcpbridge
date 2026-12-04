@@ -1,0 +1,54 @@
+name: live-check
+
+# Verifies the *deployed* instance from GitHub's network: health endpoints,
+# OAuth discovery, dynamic client registration, the authorization-code exchange
+# with PKCE, and one real tool call against the upstream API.
+#
+# Run it from the Actions tab, or via the API:
+#   gh workflow run live-check.yml -f base_url=https://mcpbridge-demo-neil-lien.vercel.app
+on:
+  workflow_dispatch:
+    inputs:
+      base_url:
+        description: Base URL of the deployed instance
+        required: false
+        default: https://mcpbridge-demo-neil-lien.vercel.app
+
+permissions:
+  contents: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci
+
+      - name: Verify the public deployment
+        env:
+          BASE_URL: ${{ inputs.base_url }}
+        run: node test/verify-deploy.mjs "$BASE_URL" --json > live-check.json || true
+
+      - name: Show report
+        if: always()
+        run: cat live-check.json
+
+      - name: Publish report to the live-check branch
+        if: always()
+        run: |
+          git config user.name  'mcpbridge-bot'
+          git config user.email 'bot@mcpbridge.dev'
+          git checkout -B live-check
+          git add -f live-check.json
+          git commit -m "live-check: automated verification of ${BASE_URL:-the deployment}" || true
+          git push -f origin live-check
+
+      - name: Fail when any check failed
+        if: always()
+        run: node -e "const r = require('./live-check.json'); console.log(\`\${r.passed} passed, \${r.failed} failed\`); if (r.failed > 0) process.exit(1);"
